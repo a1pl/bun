@@ -9,7 +9,7 @@
 import type { Config } from "../config.ts";
 import type { CargoBuild, Dependency } from "../source.ts";
 
-const LOLHTML_COMMIT = "608cc4a66b7ab4fcbe1bbdeb25df8f265572b11c";
+const LOLHTML_COMMIT = "9ae5834037112baa39dc47f3a5418e6b708f6278";
 
 /**
  * -Zbuild-std requires an explicit --target even when host == target.
